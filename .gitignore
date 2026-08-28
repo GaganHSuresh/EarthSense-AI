@@ -1,0 +1,29 @@
+# Node / React Frontend
+node_modules/
+build/
+npm-debug.log
+.env
+.env.local
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+
+# OS / Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets
+backend/data/EuroSAT/
+backend/data/AIDER/
+frontend_backup/
+backend/main_backup.py
+backend/data/last_fetched_satellite.png
